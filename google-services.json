@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "203158853560",
+    "firebase_url": "https://rayhan439-post8-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "rayhan439-post8",
+    "storage_bucket": "rayhan439-post8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:203158853560:android:a69ef932f16ab9e1f0e14d",
+        "android_client_info": {
+          "package_name": "com.rayhan439.postest8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgGaJnlepN55QlERJ2ejLDBuNb9kRgJ9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
